@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "donutbid",
+  "version": "1.0",
+  "name": "DonutBid",
+  "environment": "client",
+  "entrypoints": { "client": ["bid.DonutBid"] },
+  "depends": { "minecraft": "~26.3", "fabricloader": ">=0.19.5", "fabric-api": "*" }
+}
